@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Chromium Monochrome Dark",
+  "version": "1.0",
+  "description": "Minimalist monochrome dark theme",
+  "theme": {
+    "colors": {
+      "frame": [18, 18, 18],
+      "frame_inactive": [24, 24, 24],
+      "toolbar": [28, 28, 28],
+      "tab_background_text": [150, 150, 150],
+      "tab_text": [230, 230, 230],
+      "tab_background": [35, 35, 35],
+      "ntp_background": [18, 18, 18],
+      "ntp_text": [220, 220, 220],
+      "omnibox_background": [35, 35, 35],
+      "omnibox_text": [230, 230, 230]
+    }
+  }
+}
